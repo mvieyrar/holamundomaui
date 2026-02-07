@@ -1,0 +1,5 @@
+C:\Users\aleviemk\source\repos\HolaMundoMaui\HolaMundoInicioDeSesion\obj\Debug\net8.0-android\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+C:\Users\aleviemk\source\repos\HolaMundoMaui\HolaMundoInicioDeSesion\obj\Debug\net8.0-android\build.props
+C:\Users\aleviemk\source\repos\HolaMundoMaui\HolaMundoInicioDeSesion\obj\Debug\net8.0-android\adb.props
+C:\Users\aleviemk\source\repos\HolaMundoMaui\HolaMundoInicioDeSesion\obj\Debug\net8.0-android\_CompileBindingJava.FileList.txt
+C:\Users\aleviemk\source\repos\HolaMundoMaui\HolaMundoInicioDeSesion\obj\Debug\net8.0-android\HolaMundoInicioDeSesion.csproj.AssemblyReference.cache
